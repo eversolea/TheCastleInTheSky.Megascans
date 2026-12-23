@@ -1,2 +1,2 @@
 The Megascan content for https://github.com/eversolea/TheCastleInTheSky
-Use 7-zip to combine the files into an archive, then extract the archive to Content/Megascans/ in TheCastleInTheSky repo
+Use 7-zip to combine the files in this repo's Megascans/ folder into an archive, then extract the archive to Content/Megascans/ in TheCastleInTheSky repo
